@@ -1,0 +1,32 @@
+Grupo:
+Arthur Rodrigues Bordon de Souza
+Arthur Ribeiro de Araújo
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+Identifique 4 stakeholders:
+
+Farmácia veterinária: controlar a entrada de entrada e saídas de medicamentos, vacinas, rações e etc., recebendo alertas de estoque mínimo e acompanhar validade.
+
+Gestor de Finanças: precisa de emitir fatura e recibos, controlar pagamentos de consultas, vacinas, exames planos, reembolsos. 
+
+Laboratório de análises: recebe pedidos de exames ou encomendas, partilha os resultados.
+
+Técnico veterinário: consulta o plano de cuidados. medicações e procedimentos em curso, apoia o veterinário durante consultas, vacinações e etc.
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Identifique 4 stakeholders do projeto pessoal:
+
+Desenvolvedores web: cuidam da parte técnica da pagina, onde criam e modificam o código fonte para criar uma experiencia melhor.
+
+Artistas web designers: cuidam da parte visual, deixando mais agradável para o usuário e coerente para o tema da página.
+
+Empresa de segurança: se inserem na página com um sistema de segurança web, onde armazena as informações de usuário possibilitando cadastro e login.
+
+Usuários/ fãs: se inserem no site e contribuem nele como uma comunidade e se informam sobre a serie.
+
+///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+
+Sistema de login e cadastro: Funcional
+Sistema de Busca de dados: Funcional
+Sistema de segurança: não funcional
+Web designers(visual do site e conforto para usuário): não funcional
